@@ -1,6 +1,4 @@
-### Sistema de Gestión de Inventarios
-
-# Análisis del Proyecto
+# Sistema de Gestión de Inventarios
 
 ## Introducción
 
@@ -63,4 +61,4 @@ Control de versiones: Git y GitHub
 
 * No se contempla la persistencia distribuida en múltiples nodos.
 
-* Se asume que la conexión a internet y el entorno de despliegue son estables.[text](url)
+* Se asume que la conexión a internet y el entorno de despliegue son estables.

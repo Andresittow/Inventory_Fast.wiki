@@ -3,6 +3,6 @@
 
 [Requerimientos del sistema](2.-Requerimientos-del-Sistema)
 
-[Historias de Usuario](3.-Historia-de-Usuario-HU01)
+[Historias de Usuario](3.-Historias-de-Usuario)
 
 [Vistas de Diseño](4.-Vistas-de-diseño)
